@@ -6,6 +6,8 @@ connection.execute("PRAGMA foreign_keys = ON")
 
 cursor = connection.cursor()
 
+#Initially I only want these four columns, but I can add more later if needed. I want to make sure that the sku is unique and that the quantity is always a non-negative integer.
+#
 cursor.execute("""
     CREATE TABLE IF NOT EXISTS inventory (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
