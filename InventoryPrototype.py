@@ -34,4 +34,3 @@ def delete_item(sku):
     cursor.execute("DELETE FROM inventory WHERE sku = ?", (sku,))
     connection.commit()
 
-
